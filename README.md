@@ -3,7 +3,7 @@
 A spam filter can be wrong in two ways: it can let spam through, or it can hide a real message. This project builds a Naive Bayes filter for SMS messages and looks at both mistakes, not just accuracy.
 
 - **Kaggle notebook:** [SMS Spam Collection](https://www.kaggle.com/code/anahitapouladi/sms-spam-collection-naive-bayes)
-- **Notebook in this repository:** [`notebooks/SMS_Spam_Naive_Bayes_Final.ipynb`](notebooks/SMS_Spam_Naive_Bayes_Final.ipynb)
+- **Notebook in this repository:** [`notebooks/SMS_Spam_Naive_Bayes.ipynb`](notebooks/SMS_Spam_Naive_Bayes.ipynb)
 
 ## What I did
 
@@ -54,7 +54,7 @@ On Kaggle, add the same dataset with **Add Input**; the notebook finds the file 
 ├── requirements.txt
 ├── .gitignore
 ├── data/README.md
-├── notebooks/SMS_Spam_Naive_Bayes_Final.ipynb
+├── notebooks/SMS_Spam_Naive_Bayes.ipynb
 ├── images/                 14 charts from the notebook
 └── docs/
     ├── Project_Notes.md
