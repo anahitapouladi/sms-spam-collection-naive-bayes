@@ -3,7 +3,7 @@
 ## What was checked
 
 - Notebook: 65 cells (25 code, 40 Markdown) with 14 figures and no saved errors.
-- The text and table outputs of all 25 code cells were the same in every run listed below.
+- The numbers and tables from all 25 code cells matched in every run listed below. Some printed wording and chart titles were edited later, without changing any calculation.
 
 | Run | Environment |
 |---|---|
